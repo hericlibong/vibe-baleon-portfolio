@@ -1,14 +1,23 @@
+# Dependencies
 node_modules/
 dist/
-.env
-.DS_Store
 
-# Environnements virtuels
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Python virtual environments
 venv/
 .venv/
 env/
 bin/
 obj/
+
+# macOS
+.DS_Store
 
 # Logs
 logs
